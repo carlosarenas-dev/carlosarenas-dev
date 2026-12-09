@@ -4,10 +4,10 @@
 
 <br/>
 
-<a href="https://carlosarenas-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-0f0d0b?style=for-the-badge&logo=googlechrome&logoColor=ffb000" alt="Portfolio"/></a>
-<a href="https://carlosarenas-dev.github.io/cv.pdf"><img src="https://img.shields.io/badge/Descargar_CV-0f0d0b?style=for-the-badge&logo=readdotcv&logoColor=ffb000" alt="Descargar CV"/></a>
-<a href="mailto:arenasgarrocarlos@gmail.com"><img src="https://img.shields.io/badge/Email-0f0d0b?style=for-the-badge&logo=gmail&logoColor=ffb000" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Disponible-Remoto-ffb000?style=for-the-badge&labelColor=0f0d0b" alt="Disponible para trabajo remoto"/>
+<a href="https://carlosarenas-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-0b0b0c?style=for-the-badge&logo=googlechrome&logoColor=ff3b30" alt="Portfolio"/></a>
+<a href="https://carlosarenas-dev.github.io/cv.pdf"><img src="https://img.shields.io/badge/Descargar_CV-0b0b0c?style=for-the-badge&logo=readdotcv&logoColor=ff3b30" alt="Descargar CV"/></a>
+<a href="mailto:arenasgarrocarlos@gmail.com"><img src="https://img.shields.io/badge/Email-0b0b0c?style=for-the-badge&logo=gmail&logoColor=ff3b30" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Disponible-Remoto-ff3b30?style=for-the-badge&labelColor=0b0b0c" alt="Disponible para trabajo remoto"/>
 
 </div>
 
@@ -55,7 +55,7 @@ Desarrollador de software **Full Stack** con más de 3 años de experiencia crea
   <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence"/>
   <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" alt="GSAP"/>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/Scrum-0f0d0b?style=flat-square&logo=scrumalliance&logoColor=ffb000" alt="Scrum"/>
+  <img src="https://img.shields.io/badge/Scrum-0b0b0c?style=flat-square&logo=scrumalliance&logoColor=ff3b30" alt="Scrum"/>
 </p>
 
 ---
