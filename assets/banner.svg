@@ -4,13 +4,13 @@
       <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
     <radialGradient id="glow" cx="78%" cy="40%" r="55%">
-      <stop offset="0" stop-color="#ffb000" stop-opacity="0.20"/>
-      <stop offset="1" stop-color="#ffb000" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff3b30" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#ff3b30" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="sweep" x1="0" x2="1">
-      <stop offset="0" stop-color="#ffb000" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffb000" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#ffb000" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff3b30" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff3b30" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff3b30" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1200" height="320" rx="14"/></clipPath>
     <style>
@@ -36,48 +36,48 @@
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1200" height="320" fill="#0f0d0b"/>
+    <rect width="1200" height="320" fill="#0b0b0c"/>
     <rect width="1200" height="320" fill="url(#grid)"/>
     <rect width="1200" height="320" fill="url(#glow)"/>
     <rect class="scan" x="0" y="318" width="360" height="2" fill="url(#sweep)"/>
 
     <!-- estado -->
     <g class="up d1">
-      <rect x="56" y="58" width="336" height="28" rx="14" fill="#ffb000" fill-opacity="0.08" stroke="#ffb000" stroke-opacity="0.35"/>
-      <circle class="pulse" cx="74" cy="72" r="4.5" fill="#ffb000"/>
-      <text x="88" y="77" class="mono" font-size="13" fill="#f6d7a7">Lima, Perú · abierto a trabajo remoto</text>
+      <rect x="56" y="58" width="336" height="28" rx="14" fill="#ff3b30" fill-opacity="0.08" stroke="#ff3b30" stroke-opacity="0.35"/>
+      <circle class="pulse" cx="74" cy="72" r="4.5" fill="#ff3b30"/>
+      <text x="88" y="77" class="mono" font-size="13" fill="#ffb3ad">Lima, Perú · abierto a trabajo remoto</text>
     </g>
 
     <!-- nombre -->
-    <text x="54" y="160" class="sans up d2" font-size="68" font-weight="700" fill="#f4ede4" letter-spacing="-1">Carlos Arenas</text>
-    <line class="line" x1="58" y1="184" x2="578" y2="184" stroke="#ffb000" stroke-width="2"/>
+    <text x="54" y="160" class="sans up d2" font-size="68" font-weight="700" fill="#f1f0ea" letter-spacing="-1">Carlos Arenas</text>
+    <line class="line" x1="58" y1="184" x2="578" y2="184" stroke="#ff3b30" stroke-width="2"/>
 
     <!-- rol rotativo -->
     <g class="up d3">
-      <text x="56" y="226" class="mono" font-size="20" fill="#ffb000">&gt;</text>
-      <g class="roles mono" font-size="20" fill="#e8dccb">
+      <text x="56" y="226" class="mono" font-size="20" fill="#ff3b30">&gt;</text>
+      <g class="roles mono" font-size="20" fill="#f1f0ea">
         <text x="80" y="226">Desarrollador Full Stack</text>
         <text x="80" y="226">Java · Spring Boot · Angular</text>
         <text x="80" y="226">Software bancario en 6 países</text>
         <text x="80" y="226">Desarrollo asistido por IA</text>
       </g>
     </g>
-    <text x="56" y="268" class="sans up d4" font-size="15" fill="#9c9087">Backend · Frontend · Bases de datos · Móvil</text>
+    <text x="56" y="268" class="sans up d4" font-size="15" fill="#8d8c86">Backend · Frontend · Bases de datos · Móvil</text>
 
     <!-- ventana de código decorativa -->
     <g class="float" transform="translate(0,0)">
       <g class="up d3">
-        <rect x="760" y="62" width="384" height="200" rx="12" fill="#17140f" stroke="#ffffff" stroke-opacity="0.08"/>
+        <rect x="760" y="62" width="384" height="200" rx="12" fill="#121214" stroke="#ffffff" stroke-opacity="0.08"/>
         <circle cx="782" cy="84" r="5" fill="#ff5f57" fill-opacity=".8"/>
         <circle cx="800" cy="84" r="5" fill="#febc2e" fill-opacity=".8"/>
         <circle cx="818" cy="84" r="5" fill="#28c840" fill-opacity=".8"/>
-        <text x="1124" y="88" text-anchor="end" class="mono" font-size="11" fill="#6f655c">Developer.java</text>
+        <text x="1124" y="88" text-anchor="end" class="mono" font-size="11" fill="#5e5d58">Developer.java</text>
         <g class="mono" font-size="13.5">
-          <text x="782" y="124"><tspan fill="#c792ea">public class</tspan><tspan fill="#ffcb6b"> Developer</tspan><tspan fill="#e8dccb"> {</tspan></text>
-          <text x="800" y="150"><tspan fill="#c792ea">String</tspan><tspan fill="#e8dccb"> name = </tspan><tspan fill="#c3e88d">"Carlos Arenas"</tspan><tspan fill="#e8dccb">;</tspan></text>
-          <text x="800" y="174"><tspan fill="#c792ea">String</tspan><tspan fill="#e8dccb"> role = </tspan><tspan fill="#c3e88d">"Full Stack"</tspan><tspan fill="#e8dccb">;</tspan></text>
-          <text x="800" y="198"><tspan fill="#c792ea">boolean</tspan><tspan fill="#e8dccb"> remote = </tspan><tspan fill="#ffb000">true</tspan><tspan fill="#e8dccb">;</tspan></text>
-          <text x="782" y="232"><tspan fill="#e8dccb">}</tspan><tspan class="cursor" fill="#ffb000"> ▍</tspan></text>
+          <text x="782" y="124"><tspan fill="#c792ea">public class</tspan><tspan fill="#ffcb6b"> Developer</tspan><tspan fill="#f1f0ea"> {</tspan></text>
+          <text x="800" y="150"><tspan fill="#c792ea">String</tspan><tspan fill="#f1f0ea"> name = </tspan><tspan fill="#c3e88d">"Carlos Arenas"</tspan><tspan fill="#f1f0ea">;</tspan></text>
+          <text x="800" y="174"><tspan fill="#c792ea">String</tspan><tspan fill="#f1f0ea"> role = </tspan><tspan fill="#c3e88d">"Full Stack"</tspan><tspan fill="#f1f0ea">;</tspan></text>
+          <text x="800" y="198"><tspan fill="#c792ea">boolean</tspan><tspan fill="#f1f0ea"> remote = </tspan><tspan fill="#ff3b30">true</tspan><tspan fill="#f1f0ea">;</tspan></text>
+          <text x="782" y="232"><tspan fill="#f1f0ea">}</tspan><tspan class="cursor" fill="#ff3b30"> ▍</tspan></text>
         </g>
       </g>
     </g>
