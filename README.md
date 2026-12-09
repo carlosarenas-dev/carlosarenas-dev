@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Carlos Arenas — Desarrollador Full Stack" width="100%"/>
+<img src="assets/hero.svg" alt="Carlos Arenas — Desarrollador Full Stack" width="100%"/>
 
 <br/>
 
