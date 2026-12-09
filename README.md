@@ -65,16 +65,17 @@ Desarrollador de software **Full Stack** con más de 3 años de experiencia crea
 <table>
 <tr>
 <td width="58%" valign="top">
-<a href="https://carlosarenas-dev.github.io"><img src="assets/portfolio.gif" alt="Portfolio 3D" width="100%"/></a>
+<a href="https://carlosarenas-dev.github.io"><img src="assets/portfolio.gif" alt="Portfolio interactivo" width="100%"/></a>
 </td>
 <td width="42%" valign="top">
 
-#### [Portfolio 3D](https://carlosarenas-dev.github.io)
-Escena 3D de un escritorio en la que la cámara entra en el monitor y abre una interfaz navegable con teclado o ratón. Bilingüe y adaptado a móvil, con despliegue automático.
+#### [Portfolio interactivo](https://carlosarenas-dev.github.io)
+Portada con un **teclado 3D con física** que forma mi nombre y se puede empujar con el cursor; secciones a pantalla completa con scroll por secciones, animaciones de entrada y un fondo de partículas con shaders. Bilingüe y adaptado a móvil, con despliegue automático.
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black)
+![cannon-es](https://img.shields.io/badge/cannon--es-333333?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 [**Ver demo →**](https://carlosarenas-dev.github.io) · [Código](https://github.com/carlosarenas-dev/carlosarenas-dev.github.io)
@@ -85,7 +86,7 @@ Escena 3D de un escritorio en la que la cámara entra en el monitor y abre una i
 <td width="58%" valign="top">
 
 #### [MediaFlip](https://github.com/carlosarenas-dev/mediaflip)
-App portable para Windows que convierte animaciones **Flash (SWF) a GIF, WebP y APNG sin pérdida**, con un codificador GIF propio, y **MOV a MP4 idéntico**, verificado fotograma a fotograma. Interfaz con pestañas, arrastrar y soltar, y línea de comandos.
+App portable para Windows hecha a pedido de un cliente que conocí por Discord: convierte animaciones **Flash (SWF) a GIF, WebP y APNG sin pérdida**, con un codificador GIF propio, y **videos a MP4 sin alterar sus colores**. Interfaz con pestañas, arrastrar y soltar, y línea de comandos.
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white)
