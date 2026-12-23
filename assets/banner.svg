@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Carlos Arenas, desarrollador full stack en Lima, Perú">
+  <style>text { font-family: 'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif; }</style>
+  <rect width="1200" height="320" fill="#e6e2db"/>
+  <rect x="48" y="56" width="1112" height="232" fill="#1c1b19"/>
+  <rect x="40" y="48" width="1112" height="232" fill="#faf8f4" stroke="#1c1b19" stroke-width="3"/>
+  <rect x="68" y="28" width="112" height="40" fill="#faf8f4" stroke="#1c1b19" stroke-width="3"/>
+  <text x="124" y="54" text-anchor="middle" font-size="18" font-weight="600" fill="#1c1b19">perfil.txt</text>
+  <text x="88" y="156" font-size="68" font-weight="700" letter-spacing="-2" fill="#1c1b19">Carlos Arenas<tspan fill="#c8102e">.</tspan></text>
+  <text x="90" y="200" font-size="25" fill="#6f6a62">Desarrollador full stack en Lima, Perú</text>
+  <text x="90" y="244" font-size="18" font-weight="600" fill="#1c1b19">Backend · Frontend · Bases de datos · Móvil</text>
+  <rect x="876" y="49.500" width="274.500" height="229" fill="#c8102e"/>
+  <line x1="876" y1="48" x2="876" y2="280" stroke="#1c1b19" stroke-width="3"/>
+  <text x="912" y="150" font-size="19" fill="#ffffff">Modalidad</text>
+  <text x="910" y="198" font-size="44" font-weight="700" letter-spacing="-1" fill="#ffffff">Remoto</text>
+</svg>
